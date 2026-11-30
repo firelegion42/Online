@@ -21,6 +21,7 @@ GameObject:
   - component: {fileID: 8277122888303561507}
   - component: {fileID: 8710739959044379595}
   - component: {fileID: 6810087368206605633}
+  - component: {fileID: -197461084596507962}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -274,6 +275,7 @@ MonoBehaviour:
   NestedObjects: []
   NetworkedBehaviours:
   - {fileID: 7884993601230818999}
+  - {fileID: -197461084596507962}
   ForceRemoteRenderTimeframe: 0
 --- !u!114 &3826393893242048494
 MonoBehaviour:
@@ -473,3 +475,22 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &-197461084596507962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2593686874378308849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75eec16f743847f4bb4b2a9907cd9e27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerColor
+  _meshRenderer: {fileID: 3059235290578349421}
+  materials:
+  - {fileID: 2100000, guid: 0c47fbc0ca98b5e42b54fef98e682657, type: 2}
+  - {fileID: 2100000, guid: cb6eb880a1f515646885cbb47d280bec, type: 2}
+  - {fileID: 2100000, guid: 9b3a1c0893a3db348b86fd1b39e25571, type: 2}
+  - {fileID: 2100000, guid: 345f08317b28c444882dba5e25856a10, type: 2}
+  _NetworkedColor: {r: 0, g: 0.15090688, b: 0.8792453, a: 0}
