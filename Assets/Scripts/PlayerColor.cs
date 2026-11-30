@@ -21,7 +21,6 @@ public class PlayerColor : NetworkBehaviour
 
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
-            Debug.Log("E pressed, StateAuthority: " + HasStateAuthority);
             int random = Random.Range(0, materials.Length);
             NetworkedColor = materials[random].color;
         }
