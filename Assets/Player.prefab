@@ -76,7 +76,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: cb6eb880a1f515646885cbb47d280bec, type: 2}
+  - {fileID: 2100000, guid: 0c47fbc0ca98b5e42b54fef98e682657, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -312,7 +312,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8de5b5723a3e8b4792b80e467f01787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerJump
-  _jumpForce: 10
+  _jumpForce: 300
   _groundMask:
     serializedVersion: 2
     m_Bits: 16
